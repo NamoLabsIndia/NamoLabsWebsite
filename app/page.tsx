@@ -1,25 +1,14 @@
-import Hero from "@/components/home/Hero";
-// import LogoLoopSection from "@/components/home/LogoLoopSection";
-import ApproachSection from "@/components/home/ApproachSection";
-import ResearchDomains from "@/components/home/ResearchDomains";
-import OneStopFirmSection from "@/components/home/OneStopFirmSection";
-import BharatSection from "@/components/home/BharatSection";
-import TestimonialsSection from "@/components/home/TestimonialsSection";
-import ResearchUpdates from "@/components/home/ResearchUpdates";
-import CountdownSection from "@/components/home/CountdownSection";
-
 export default function HomePage() {
   return (
-    <>
-      <Hero />
-      {/* <LogoLoopSection /> */}
-      <ApproachSection />
-      <ResearchDomains />
-      <OneStopFirmSection />
-      <BharatSection />
-      <TestimonialsSection />
-      <ResearchUpdates />
-      <CountdownSection />
-    </>
+    <section className="min-h-screen w-full flex flex-col items-center justify-center bg-white px-6 text-center">
+      <img
+        src="/rebellion-logo.png"
+        alt="Rebellion LLP"
+        className="w-[240px] sm:w-[320px] md:w-[380px] h-auto object-contain select-none"
+      />
+      <p className="mt-6 text-sm sm:text-base font-medium tracking-[0.22em] uppercase text-[#2D2D2D]/70">
+        Rebellion LLP
+      </p>
+    </section>
   );
 }

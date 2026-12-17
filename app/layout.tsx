@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import Navbar from "@/components/navbar/Navbar";
-import Footer from "@/components/footer/Footer";
 import { Be_Vietnam_Pro, League_Spartan } from 'next/font/google';
 import Script from "next/script";
 
@@ -21,8 +19,8 @@ const BASE_URL = "https://rebellion.in";
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
   title: {
-    default: "Rebellion — Deep Tech. For Humanity.",
-    template: "%s | Rebellion",
+    default: "Rebellion LLP",
+    template: "%s | Rebellion LLP",
   },
   description:
     "Rebellion builds secure digital infrastructure — post-quantum cryptography, blockchain, AI, and enterprise systems for governments, businesses, and developers.",
@@ -178,7 +176,7 @@ export default function RootLayout({
         <link rel="shortcut icon" href="/rebellion-logo.png" type="image/png" />
         <link rel="apple-touch-icon" href="/rebellion-logo.png" />
       </head>
-      <body className={`${beVietnamPro.className} ${leagueSpartan.variable} bg-white text-namo-black antialiased selection:bg-accent selection:text-white`}>
+      <body className={`${beVietnamPro.className} ${leagueSpartan.variable} bg-white text-[#1A1A1A] antialiased selection:bg-[#0055FF] selection:text-white`}>
         {/* Google Analytics */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-71J4X92HG4"
@@ -221,9 +219,7 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
         />
-        <Navbar />
         <main>{children}</main>
-        <Footer />
       </body>
     </html>
   );
