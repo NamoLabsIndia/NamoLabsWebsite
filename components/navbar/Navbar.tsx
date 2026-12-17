@@ -80,12 +80,14 @@ export default function Navbar() {
               {/* Logo */}
               <Link
                 href="/"
-                className="flex items-center shrink-0 transition-opacity hover:opacity-80 pl-3"
+                className="flex items-center shrink-0 transition-opacity hover:opacity-85 pl-3"
                 onMouseEnter={() => setActiveMenu(null)}
               >
-                <span className={`font-spartan font-bold text-[26px] tracking-tight leading-none ${isTransparent ? 'text-white' : 'text-namo-black'}`}>
-                  Namo Labs
-                </span>
+                <img
+                  src={isTransparent ? "/rebellion-logo-dark.png" : "/rebellion-logo.png"}
+                  alt="Rebellion"
+                  className="h-[26px] w-auto object-contain"
+                />
               </Link>
 
               {/* Center nav links */}
@@ -134,8 +136,8 @@ export default function Navbar() {
                   className={cn(
                     "group inline-flex items-center justify-center gap-2 rounded-full min-h-[44px] px-7 text-[15px] font-medium transition-colors shadow-sm",
                     isTransparent
-                      ? "text-namo-black bg-white hover:bg-gray-100"
-                      : "text-white bg-[#0A0A0A] hover:bg-gray-800"
+                      ? "text-white bg-accent hover:bg-accent-hover shadow-accent/30"
+                      : "text-white bg-accent hover:bg-accent-hover shadow-accent/20"
                   )}
                 >
                   Contact Us
@@ -159,7 +161,11 @@ export default function Navbar() {
             <div className="lg:hidden flex flex-col">
               <div className="flex justify-between items-center px-4 pl-5 py-3">
                 <Link href="/" className="relative flex items-center gap-2">
-                  <span className={`font-spartan font-bold text-[20px] tracking-tight leading-none ${isTransparent ? 'text-white' : 'text-namo-black'}`}>Namo Labs</span>
+                  <img
+                    src={isTransparent ? "/rebellion-logo-dark.png" : "/rebellion-logo.png"}
+                    alt="Rebellion"
+                    className="h-[22px] w-auto object-contain"
+                  />
                 </Link>
                 <div className="flex items-center gap-3">
                   <button

@@ -11,12 +11,12 @@ export default function CollaborateBanner() {
       <div className="max-w-[1200px] mx-auto px-6">
         
         {/* Banner Container */}
-        <div className="relative rounded-[32px] overflow-hidden bg-gradient-to-br from-[#F4F7FF] via-white to-[#EEF2FF] border border-blue-100 shadow-[0_8px_32px_rgba(59,130,246,0.06)]">
+        <div className="relative rounded-[32px] overflow-hidden bg-gradient-to-br from-[#FFF4F4] via-white to-[#FFEAEA] border border-red-100 shadow-[0_8px_32px_rgba(252,10,1,0.06)]">
           
-          {/* Smooth Subtle Blue Glows */}
+          {/* Smooth Subtle Red Glows */}
           <div className="absolute inset-0 pointer-events-none">
-            <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(ellipse_at_top_left,rgba(59,130,246,0.08),transparent_50%)]" />
-            <div className="absolute bottom-0 right-0 w-full h-full bg-[radial-gradient(ellipse_at_bottom_right,rgba(99,102,241,0.05),transparent_50%)]" />
+            <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(ellipse_at_top_left,rgba(252,10,1,0.08),transparent_50%)]" />
+            <div className="absolute bottom-0 right-0 w-full h-full bg-[radial-gradient(ellipse_at_bottom_right,rgba(220,38,38,0.06),transparent_50%)]" />
           </div>
 
           <div className="relative z-10 flex flex-col p-6 lg:p-8 gap-6 lg:gap-8">
@@ -59,7 +59,7 @@ export default function CollaborateBanner() {
                 className="hidden lg:block w-64 lg:w-80 xl:w-96 flex-shrink-0 relative"
               >
                 {/* Glow behind image */}
-                <div className="absolute inset-0 bg-blue-400 rounded-full blur-[60px] opacity-20" />
+                <div className="absolute inset-0 bg-red-400 rounded-full blur-[60px] opacity-20" />
                 
                 {/* Image with Hover Effect */}
                 <motion.div
@@ -85,8 +85,8 @@ export default function CollaborateBanner() {
               className="grid grid-cols-1 md:grid-cols-3 gap-4"
             >
               {/* Card 1 */}
-              <div className="bg-white rounded-xl p-4 shadow-sm border border-blue-50/50 hover:shadow-md transition-shadow">
-                <div className="w-10 h-10 rounded-full bg-blue-50 flex items-center justify-center text-accent mb-3">
+              <div className="bg-white rounded-xl p-4 shadow-sm border border-red-50/70 hover:shadow-md transition-shadow">
+                <div className="w-10 h-10 rounded-full bg-red-50 flex items-center justify-center text-accent mb-3">
                   <Users size={18} strokeWidth={2} />
                 </div>
                 <h3 className="text-[13px] font-bold text-namo-black mb-1">Open to Researchers</h3>
@@ -94,8 +94,8 @@ export default function CollaborateBanner() {
               </div>
               
               {/* Card 2 */}
-              <div className="bg-white rounded-xl p-4 shadow-sm border border-blue-50/50 hover:shadow-md transition-shadow">
-                <div className="w-10 h-10 rounded-full bg-blue-50 flex items-center justify-center text-accent mb-3">
+              <div className="bg-white rounded-xl p-4 shadow-sm border border-red-50/70 hover:shadow-md transition-shadow">
+                <div className="w-10 h-10 rounded-full bg-red-50 flex items-center justify-center text-accent mb-3">
                   <Landmark size={18} strokeWidth={2} />
                 </div>
                 <h3 className="text-[13px] font-bold text-namo-black mb-1">Industry Partnerships</h3>
@@ -103,8 +103,8 @@ export default function CollaborateBanner() {
               </div>
               
               {/* Card 3 */}
-              <div className="bg-white rounded-xl p-4 shadow-sm border border-blue-50/50 hover:shadow-md transition-shadow">
-                <div className="w-10 h-10 rounded-full bg-blue-50 flex items-center justify-center text-accent mb-3">
+              <div className="bg-white rounded-xl p-4 shadow-sm border border-red-50/70 hover:shadow-md transition-shadow">
+                <div className="w-10 h-10 rounded-full bg-red-50 flex items-center justify-center text-accent mb-3">
                   <Globe2 size={18} strokeWidth={2} />
                 </div>
                 <h3 className="text-[13px] font-bold text-namo-black mb-1">Global Impact</h3>

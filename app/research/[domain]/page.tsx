@@ -16,7 +16,7 @@ export function generateMetadata({ params }: { params: { domain: string } }) {
   if (!data) return { title: 'Research Not Found' };
   
   return {
-    title: `${data.tag} Research | Namo Labs`,
+    title: `${data.tag} Research | Rebellion`,
     description: data.heroDescription,
   };
 }
@@ -29,7 +29,7 @@ export default function ResearchDomainPage({ params }: { params: { domain: strin
   }
 
   return (
-    <main className="min-h-screen pt-32 pb-24 bg-white selection:bg-blue-100">
+    <main className="min-h-screen pt-32 pb-24 bg-white selection:bg-red-100">
       <div className="max-w-[1400px] mx-auto px-6 flex flex-col gap-8">
         
         {/* 1. Hero Card */}

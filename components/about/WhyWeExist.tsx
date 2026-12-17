@@ -40,7 +40,7 @@ export default function WhyWeExist() {
           
           <div className="text-[16px] md:text-[18px] leading-[1.7] font-medium text-[#4a5568]">
             <p>
-              Technology has become one of humanity's most powerful tools. Its impact extends beyond software into healthcare, national security, finance, education, scientific discovery, and public infrastructure. Namo Labs exists to ensure that this technological progress remains secure, responsible, and beneficial for mankind.
+              Technology has become one of humanity's most powerful tools. Its impact extends beyond software into healthcare, national security, finance, education, scientific discovery, and public infrastructure. Rebellion exists to ensure that this technological progress remains secure, responsible, and beneficial for mankind.
             </p>
           </div>
         </motion.div>

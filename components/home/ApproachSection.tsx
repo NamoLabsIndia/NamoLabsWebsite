@@ -54,7 +54,7 @@ function Feature({ icon, title, description, image }: (typeof features)[number])
         </div>
       </div>
       <div className="transition-transform duration-300 group-hover:translate-x-1 flex-1">
-        <h4 className="font-semibold text-accent text-[16px] mb-1 group-hover:text-blue-800 transition-colors duration-300">{title}</h4>
+        <h4 className="font-semibold text-accent text-[16px] mb-1 group-hover:text-red-800 transition-colors duration-300">{title}</h4>
         <p className="text-[13px] sm:text-[14px] text-gray-500 leading-[1.6] group-hover:text-gray-800 transition-colors duration-300">{description}</p>
       </div>
     </div>
@@ -83,7 +83,7 @@ export default function ApproachSection() {
           transition={{ duration: 0.5, delay: 0.05 }}
           className="text-center text-4xl sm:text-6xl font-[700] text-namo-black mb-6 leading-[1.1]"
         >
-          How Namo Labs
+          How Rebellion
           <br className="hidden sm:block" /> Takes a Different Direction
         </motion.h2>
         <motion.p

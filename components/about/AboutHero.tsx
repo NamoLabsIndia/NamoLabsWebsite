@@ -22,7 +22,7 @@ export default function AboutHero() {
       >
         <img
           src="/About%201.png"
-          alt="About Namo Labs"
+          alt="About Rebellion"
           className="h-full w-full object-cover object-[100%_30%] [mask-image:linear-gradient(to_left,black_50%,transparent)]"
           onError={(e) => {
             (e.target as HTMLImageElement).src = 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2000&auto=format&fit=crop';
@@ -42,7 +42,7 @@ export default function AboutHero() {
             transition={{ duration: 0.6 }}
           >
             <p className="text-[12px] font-bold text-accent tracking-[0.15em] uppercase mb-6">
-              ABOUT NAMO LABS
+              ABOUT REBELLION
             </p>
             <h1 className="text-4xl md:text-5xl lg:text-[64px] font-bold text-namo-black leading-[1.05] tracking-tight">
               Driving Technology
@@ -52,7 +52,7 @@ export default function AboutHero() {
             <div className="mt-8 mb-8 h-[3px] w-12 bg-accent" />
             <div className="space-y-6 text-[15px] md:text-[16px] leading-[1.65] font-medium text-gray-700">
               <p>
-                At Namo Labs, we believe technology should solve problems that matter—not just for today, but for generations ahead.
+                At Rebellion, we believe technology should solve problems that matter—not just for today, but for generations ahead.
               </p>
               <p>
                 We conduct research, build digital infrastructure, and develop technologies across cryptography, blockchain, artificial intelligence, quantum computing, and cloud systems to strengthen governments, institutions, enterprises, and society.

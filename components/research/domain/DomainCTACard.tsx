@@ -7,12 +7,12 @@ export default function DomainCTACard({ data }: { data: DomainData }) {
   const ButtonIcon = data.ctaButtonIcon ? (isWaitlist ? Bell : ArrowRight) : null;
 
   return (
-    <div className="bg-[#FAFBFF] border-2 border-gray-100 rounded-[24px] shadow-[0_8px_32px_rgba(0,0,0,0.03)] overflow-hidden">
+    <div className="bg-[#FFF8F8] border-2 border-red-100/70 rounded-[24px] shadow-[0_8px_32px_rgba(252,10,1,0.03)] overflow-hidden">
       <div className="flex flex-col xl:flex-row items-center p-8 lg:p-12 gap-10 xl:gap-0">
         
         {/* Left Column (CTA Content) */}
         <div className="xl:w-[40%] flex flex-col items-start xl:border-r-2 xl:border-gray-100 xl:pr-12">
-          <div className="text-blue-600 text-[10px] font-bold tracking-[0.2em] uppercase mb-4">
+          <div className="text-accent text-[10px] font-bold tracking-[0.2em] uppercase mb-4">
             {data.ctaTag}
           </div>
           
@@ -37,7 +37,7 @@ export default function DomainCTACard({ data }: { data: DomainData }) {
             return (
               <div key={idx} className="flex flex-col items-start text-left">
                 <div className="flex items-center gap-3 mb-3">
-                  <div className="w-10 h-10 rounded-xl bg-blue-50/80 text-blue-600 flex items-center justify-center flex-shrink-0">
+                  <div className="w-10 h-10 rounded-xl bg-red-50/80 text-accent flex items-center justify-center flex-shrink-0">
                     <Icon size={20} strokeWidth={2} />
                   </div>
                   <h4 className="text-slate-900 font-bold text-sm leading-tight">

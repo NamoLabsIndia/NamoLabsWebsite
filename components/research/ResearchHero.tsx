@@ -8,7 +8,7 @@ import DotWave from "./DotWave";
 
 export default function ResearchHero() {
   return (
-    <section className="relative min-h-[90vh] flex flex-col justify-center overflow-hidden bg-[#FAFAFA] pt-8 pb-24">
+    <section className="relative min-h-[90vh] flex flex-col justify-center overflow-hidden bg-namo-faint pt-8 pb-24">
       {/* ── Dynamic 3D Dot Wave Background ── */}
       <DotWave />
 
@@ -22,7 +22,7 @@ export default function ResearchHero() {
             transition={{ duration: 0.5 }}
             className="text-xs font-bold tracking-[0.2em] text-accent uppercase mb-6"
           >
-            Research at Namo Labs
+            Research at Rebellion
           </motion.p>
 
           <motion.h1
@@ -72,7 +72,7 @@ export default function ResearchHero() {
           <div className="bg-white/80 backdrop-blur-xl border border-white/60 shadow-[0_8px_32px_rgba(0,0,0,0.04)] rounded-[32px] p-8 sm:p-10 w-full flex flex-col sm:grid sm:grid-cols-2 lg:flex lg:flex-row justify-between items-start lg:items-center gap-8 lg:gap-4">
             
             <div className="flex items-center gap-4">
-              <div className="w-12 h-12 rounded-xl bg-blue-50 text-accent flex items-center justify-center shrink-0">
+              <div className="w-12 h-12 rounded-xl bg-red-50 text-accent flex items-center justify-center shrink-0">
                 <ClipboardList size={24} strokeWidth={2} />
               </div>
               <div>
@@ -82,7 +82,7 @@ export default function ResearchHero() {
             </div>
 
             <div className="flex items-center gap-4">
-              <div className="w-12 h-12 rounded-xl bg-blue-50 text-accent flex items-center justify-center shrink-0">
+              <div className="w-12 h-12 rounded-xl bg-red-50 text-accent flex items-center justify-center shrink-0">
                 <User size={24} strokeWidth={2} />
               </div>
               <div>
@@ -92,7 +92,7 @@ export default function ResearchHero() {
             </div>
 
             <div className="flex items-center gap-4">
-              <div className="w-12 h-12 rounded-xl bg-blue-50 text-accent flex items-center justify-center shrink-0">
+              <div className="w-12 h-12 rounded-xl bg-red-50 text-accent flex items-center justify-center shrink-0">
                 <FileText size={24} strokeWidth={2} />
               </div>
               <div>
@@ -102,7 +102,7 @@ export default function ResearchHero() {
             </div>
 
             <div className="flex items-center gap-4">
-              <div className="w-12 h-12 rounded-xl bg-blue-50 text-accent flex items-center justify-center shrink-0">
+              <div className="w-12 h-12 rounded-xl bg-red-50 text-accent flex items-center justify-center shrink-0">
                 <Globe size={24} strokeWidth={2} />
               </div>
               <div>

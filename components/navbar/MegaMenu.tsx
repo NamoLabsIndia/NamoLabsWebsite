@@ -57,7 +57,7 @@ const platformProducts = [
     sub: "Quantum-Safe Communication Layer",
     href: "/#qscl-timer",
     card: {
-      gradient: "linear-gradient(135deg, #3B5BFF 0%, #1e2033 100%)",
+      gradient: "linear-gradient(135deg, #FC0A01 0%, #1f0a0a 100%)",
       label: "FEATURED PLATFORM",
       title: "QSCL™",
     },
@@ -69,7 +69,7 @@ const platformProducts = [
     sub: "Supply Chain & Asset Tracking",
     href: "https://www.tierratrace.in",
     card: {
-      gradient: "linear-gradient(135deg, #10b981 0%, #1e2033 100%)",
+      gradient: "linear-gradient(135deg, #B91C1C 0%, #1c0b0b 100%)",
       label: "PLATFORM",
       title: "TierraTrace™",
     },
@@ -81,7 +81,7 @@ const platformProducts = [
     sub: "Digital Asset Forensics Suite",
     href: "/platform/dafs",
     card: {
-      gradient: "linear-gradient(135deg, #6366f1 0%, #1e2033 100%)",
+      gradient: "linear-gradient(135deg, #DC2626 0%, #180909 100%)",
       label: "PLATFORM",
       title: "DAFS™",
     },
@@ -147,16 +147,16 @@ function PlatformMenu() {
 
 /* ────────────────────── RESEARCH ────────────────────── */
 const researchAreas = [
-  { icon: <Lock    size={15} className="text-blue-600"   />, label: "Cryptography",           sub: "Post-quantum & ZK protocols",       href: "/research/cryptography" },
-  { icon: <Database size={15} className="text-indigo-600" />, label: "Blockchain",            sub: "Consensus, L2, DeFi mechanisms",    href: "/research/blockchain"   },
-  { icon: <Brain   size={15} className="text-orange-500"  />, label: "Artificial Intelligence", sub: "Agentic AI, LLMs, alignment",    href: "/research/ai"           },
-  { icon: <Atom    size={15} className="text-purple-600"  />, label: "Quantum",               sub: "QKD, algorithms, error correction", href: "/research/quantum"      },
-  { icon: <Cloud   size={15} className="text-sky-500"     />, label: "Cloud",                 sub: "Secure, resilient infrastructure",  href: "/research/cloud"        },
+  { icon: <Lock    size={15} className="text-red-600"    />, label: "Cryptography",           sub: "Post-quantum & ZK protocols",       href: "/research/cryptography" },
+  { icon: <Database size={15} className="text-rose-600"  />, label: "Blockchain",            sub: "Consensus, L2, DeFi mechanisms",    href: "/research/blockchain"   },
+  { icon: <Brain   size={15} className="text-red-500"    />, label: "Artificial Intelligence", sub: "Agentic AI, LLMs, alignment",    href: "/research/ai"           },
+  { icon: <Atom    size={15} className="text-red-700"    />, label: "Quantum",               sub: "QKD, algorithms, error correction", href: "/research/quantum"      },
+  { icon: <Cloud   size={15} className="text-rose-500"   />, label: "Cloud",                 sub: "Secure, resilient infrastructure",  href: "/research/cloud"        },
 ];
 
 const researchCards = [
   {
-    gradient: "linear-gradient(135deg, #6366f1 0%, #1e2033 100%)",
+    gradient: "linear-gradient(135deg, #DC2626 0%, #1a0808 100%)",
     label: "OPEN RESEARCH",
     title: "Papers & Publications",
     href: "/research/papers",
@@ -219,8 +219,8 @@ const consultingServices = [
 ];
 
 const consultingCard = {
-  gradient: "linear-gradient(135deg, #3B5BFF 0%, #0f172a 100%)",
-  label: "NAMO LABS",
+  gradient: "linear-gradient(135deg, #FC0A01 0%, #140707 100%)",
+  label: "REBELLION",
   title: "Let's build the future together.",
   href: "/contact",
 };
@@ -266,22 +266,22 @@ function ConsultingMenu() {
 
 /* ────────────────────── COMPANY ────────────────────── */
 const companyLinks = [
-  { icon: <Building2  size={15} />, label: "About Namo Labs",  sub: "Mission, vision & research philosophy.", href: "/about"       },
+  { icon: <Building2  size={15} />, label: "About Rebellion",  sub: "Mission, vision & research philosophy.", href: "/about"       },
   { icon: <Users      size={15} />, label: "Team",             sub: "Meet the people building tomorrow.",     href: "/team"        },
   { icon: <Briefcase  size={15} />, label: "Careers",          sub: "Build the future with us.",             href: "/careers"     },
 ];
 
 const companyCards = [
   {
-    gradient: "linear-gradient(135deg, #0f172a 0%, #1e2033 70%, #3B5BFF 100%)",
+    gradient: "linear-gradient(135deg, #140707 0%, #2a0a0a 65%, #FC0A01 100%)",
     label: "QSCL LAUNCH",
     title: "Early Access 2027",
     href: "/#qscl-timer",
   },
   {
-    gradient: "linear-gradient(135deg, #3B5BFF 0%, #6366f1 100%)",
+    gradient: "linear-gradient(135deg, #FC0A01 0%, #991B1B 100%)",
     label: "From Bharat, for the World.",
-    title: "Namo Labs",
+    title: "Rebellion",
     href: "/about",
   },
 ];

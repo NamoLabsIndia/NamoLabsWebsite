@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ArrowLeft, Rocket } from "lucide-react";
 
 export const metadata = {
-  title: "DAFS™ - Namo Labs",
+  title: "DAFS™ - Rebellion",
   description: "Digital Asset Forensics Suite. Launching soon.",
 };
 
@@ -11,7 +11,7 @@ export default function DafsPage() {
   return (
     <main className="bg-white min-h-screen flex items-center justify-center pt-[104px]">
       <div className="text-center px-6">
-        <div className="w-20 h-20 bg-[#f4f7ff] text-accent rounded-full flex items-center justify-center mx-auto mb-8">
+        <div className="w-20 h-20 bg-[#fff4f4] text-accent rounded-full flex items-center justify-center mx-auto mb-8">
           <Rocket size={32} strokeWidth={1.5} />
         </div>
         <h1 className="text-4xl md:text-5xl font-bold text-namo-black tracking-tight mb-6">

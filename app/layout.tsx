@@ -16,10 +16,10 @@ const leagueSpartan = League_Spartan({
 });
 
 export const metadata: Metadata = {
-  title: "Namo Labs - Deep Tech. For Humanity.",
+  title: "Rebellion - Deep Tech. For Humanity.",
   description:
-    "Namo Labs builds secure digital infrastructure, post-quantum communication systems, blockchain solutions, AI-powered platforms, and enterprise technologies that enable governments, businesses, and developers to build the future with confidence.",
-  keywords: ["quantum security", "blockchain", "AI", "deep tech", "India", "QSCL", "cryptography"],
+    "Rebellion builds secure digital infrastructure, post-quantum communication systems, blockchain solutions, AI-powered platforms, and enterprise technologies that enable governments, businesses, and developers to build the future with confidence.",
+  keywords: ["Rebellion", "quantum security", "blockchain", "AI", "deep tech", "India", "QSCL", "cryptography"],
 };
 
 export default function RootLayout({
@@ -31,7 +31,7 @@ export default function RootLayout({
     <html lang="en" className="scroll-smooth">
       <head>
       </head>
-      <body className={`${beVietnamPro.className} ${leagueSpartan.variable} bg-white text-namo-black antialiased selection:bg-namo-black selection:text-white`}>
+      <body className={`${beVietnamPro.className} ${leagueSpartan.variable} bg-white text-namo-black antialiased selection:bg-accent selection:text-white`}>
         <Navbar />
         <main>{children}</main>
         <Footer />

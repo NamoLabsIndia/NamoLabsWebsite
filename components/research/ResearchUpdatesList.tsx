@@ -15,7 +15,7 @@ const articles = [
     description: "Our latest research on lattice-based cryptography for building quantum-safe security primitives.",
     date: "April 2, 2026",
     image: "/img/update-cryptography.jpg",
-    tagColor: "bg-blue-100 text-blue-700",
+    tagColor: "bg-red-100 text-red-700",
   },
   {
     category: "Blockchain",
@@ -24,7 +24,7 @@ const articles = [
     description: "Making our core protocols, SDKs and tools open-source to accelerate innovation.",
     date: "April 15, 2026",
     image: "/img/update-opensource.jpg",
-    tagColor: "bg-emerald-100 text-emerald-700",
+    tagColor: "bg-rose-100 text-rose-700",
   },
   {
     category: "Artificial Intelligence",
@@ -33,7 +33,7 @@ const articles = [
     description: "Understanding the internal representations of large language models to ensure safety and alignment.",
     date: "April 20, 2026",
     image: "/AI logo.jpg",
-    tagColor: "bg-orange-100 text-orange-700",
+    tagColor: "bg-red-50 text-red-600",
   },
   {
     category: "Quantum",
@@ -42,7 +42,7 @@ const articles = [
     description: "Researching next-generation quantum communication protocols for ultra-secure transfer.",
     date: "April 28, 2026",
     image: "/img/update-quantum.jpg",
-    tagColor: "bg-purple-100 text-purple-700",
+    tagColor: "bg-red-100 text-red-800",
   },
 ];
 

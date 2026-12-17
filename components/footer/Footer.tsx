@@ -82,9 +82,9 @@ const columns = [
 ];
 
 const socials = [
-  { icon: <LinkedinIcon />, href: "https://www.linkedin.com/company/namo-labs/", label: "LinkedIn" },
-  { icon: <XIcon />, href: "https://x.com/NamoLabs", label: "X" },
-  { icon: <InstaIcon />, href: "https://www.instagram.com/namo_labs/", label: "Instagram" },
+  { icon: <LinkedinIcon />, href: "https://www.linkedin.com/company/rebellion/", label: "LinkedIn" },
+  { icon: <XIcon />, href: "https://x.com/Rebellion", label: "X" },
+  { icon: <InstaIcon />, href: "https://www.instagram.com/rebellion/", label: "Instagram" },
 ];
 
 export default function Footer() {
@@ -99,9 +99,11 @@ export default function Footer() {
           {/* Brand */}
           <div className="col-span-2 md:col-span-3 lg:col-span-2">
             <Link href="/" className="inline-flex items-center gap-0.5 mb-3">
-              <span className={`font-spartan font-bold text-3xl tracking-tight leading-none ${isConsultingPage ? 'text-white' : 'text-namo-black'}`}>
-                Namo Labs
-              </span>
+              <img
+                src={isConsultingPage ? "/rebellion-logo-dark.png" : "/rebellion-logo.png"}
+                alt="Rebellion"
+                className="h-[30px] w-auto object-contain"
+              />
             </Link>
             <p className={`text-sm font-semibold mb-2 mt-2 ${isConsultingPage ? 'text-white/70' : 'text-gray-700'}`}>Deep Tech. For Humanity.</p>
 
@@ -152,7 +154,7 @@ export default function Footer() {
 
         {/* Bottom bar */}
         <div className={`border-t pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs ${isConsultingPage ? 'border-white/10 text-white/40' : 'border-gray-100 text-gray-400'}`}>
-          <p>© 2026 Namo Labs LLP. All rights reserved.</p>
+          <p>© 2026 Rebellion. All rights reserved.</p>
 
         </div>
       </div>

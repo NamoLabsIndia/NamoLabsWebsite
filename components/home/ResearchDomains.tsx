@@ -14,7 +14,7 @@ const domains = [
       "Building scalable, interoperable and secure blockchain systems for the future of decentralized infrastructure and digital trust.",
     tags: ["Consensus & BFT", "L2 Scaling / Rollups", "Cross-Chain Protocols", "MEV Research", "Tokenomics Design", "DeFi Mechanisms"],
     image: "/img/domain-blockchain.jpg",
-    accent: "text-orange-400",
+    accent: "text-red-500",
   },
   {
     number: "02",
@@ -24,7 +24,7 @@ const domains = [
       "Designing next-generation cryptographic primitives and protocols to ensure privacy, authenticity, and security in a post-quantum world.",
     tags: ["Post-Quantum (PQC)", "ZK-SNARKs / ZK-STARKs", "MPC Protocols", "FHE", "Threshold Signatures", "Protocol Design & Analysis"],
     image: "/img/domain-cryptography.jpg",
-    accent: "text-blue-400",
+    accent: "text-red-400",
   },
   {
     number: "03",
@@ -34,7 +34,7 @@ const domains = [
       "Advancing the frontiers of AI to build intelligent systems that reason, adapt, and create real-world impact responsibly.",
     tags: ["Graph Neural Networks", "Agentic AI", "LLM Safety / Alignment", "RAG Architecture", "Multimodal Systems", "Mechanistic Interpretability"],
     image: "/img/domain-ai.jpg",
-    accent: "text-cyan-400",
+    accent: "text-rose-400",
   },
   {
     number: "04",
@@ -44,7 +44,7 @@ const domains = [
       "Exploring quantum algorithms, hardware-aware designs, and error-resilient systems for the next computing revolution.",
     tags: ["Quantum Algorithms", "Quantum Cryptanalysis", "QKD Protocols", "Post-Quantum Transition", "Quantum Error Correction", "QR Primitives"],
     image: "/img/domain-quantum.jpg",
-    accent: "text-purple-400",
+    accent: "text-red-600",
   },
 ];
 
@@ -82,7 +82,7 @@ export default function ResearchDomains() {
           transition={{ delay: 0.1 }}
           className="text-center text-gray-500 max-w-xl mx-auto mb-16"
         >
-          At Namo Labs, we conduct deep research across multiple frontier domains to build secure, intelligent, and future-ready technologies.
+          At Rebellion, we conduct deep research across multiple frontier domains to build secure, intelligent, and future-ready technologies.
         </motion.p>
 
         <div className="grid grid-cols-2 gap-3 sm:gap-6">

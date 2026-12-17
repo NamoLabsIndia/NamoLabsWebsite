@@ -48,7 +48,7 @@ const steps = [
 
 export default function EngagementModel() {
   return (
-    <section className="py-24 bg-[#F4F6FF]">
+    <section className="py-24 bg-[#FFF5F5]">
       <div className="max-w-7xl mx-auto px-6">
         <motion.h2
           initial={{ opacity: 0, y: 16 }}
@@ -67,11 +67,11 @@ export default function EngagementModel() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}
-              className="relative overflow-hidden bg-white rounded-3xl p-8 lg:p-10 flex flex-col group transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_40px_rgba(59,91,255,0.15)] border border-blue-50 hover:border-blue-200/50"
+              className="relative overflow-hidden bg-white rounded-3xl p-8 lg:p-10 flex flex-col group transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_40px_rgba(252,10,1,0.14)] border border-red-50 hover:border-red-200/60"
             >
-              <div className="absolute inset-0 bg-gradient-to-br from-blue-50/0 via-transparent to-blue-100/30 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
+              <div className="absolute inset-0 bg-gradient-to-br from-red-50/0 via-transparent to-red-100/30 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
               
-              <div className="relative z-10 w-10 h-10 rounded-[12px] bg-blue-50 flex items-center justify-center text-accent font-bold text-sm mb-12 border border-blue-100/50 transition-all duration-500 group-hover:bg-accent group-hover:text-white group-hover:scale-110 group-hover:rotate-3 group-hover:shadow-lg">
+              <div className="relative z-10 w-10 h-10 rounded-[12px] bg-red-50 flex items-center justify-center text-accent font-bold text-sm mb-12 border border-red-100/60 transition-all duration-500 group-hover:bg-accent group-hover:text-white group-hover:scale-110 group-hover:rotate-3 group-hover:shadow-lg">
                 {item.step}
               </div>
               <h3 className="relative z-10 text-2xl font-bold text-namo-black mb-4 transition-colors duration-300">
@@ -83,7 +83,7 @@ export default function EngagementModel() {
 
               <div className="relative z-10 grid grid-rows-[0fr] group-hover:grid-rows-[1fr] transition-[grid-template-rows] duration-500 ease-in-out mt-0 group-hover:mt-6">
                 <div className="overflow-hidden">
-                  <ul className="space-y-3 pt-2 border-t border-blue-100/50">
+                  <ul className="space-y-3 pt-2 border-t border-red-100/60">
                     {item.details.map((detail, idx) => (
                       <li key={idx} className="flex items-start gap-2 text-sm text-gray-600">
                         <span className="text-accent mt-0.5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100 translate-x-[-10px] group-hover:translate-x-0">
@@ -108,7 +108,7 @@ export default function EngagementModel() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ delay: 0.4 }}
-          className="bg-white rounded-2xl p-8 border border-blue-100/50 shadow-sm"
+          className="bg-white rounded-2xl p-8 border border-red-100/60 shadow-sm"
         >
           <p className="text-gray-600 text-[15px] sm:text-base leading-relaxed">
             <strong className="text-namo-black font-semibold">Project-bounty pricing.</strong>{" "}

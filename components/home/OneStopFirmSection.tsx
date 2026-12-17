@@ -118,7 +118,7 @@ export default function OneStopFirmSection() {
                 viewport={{ once: true }}
                 className="text-[10px] sm:text-xs font-semibold tracking-[0.22em] text-accent uppercase mb-2 sm:mb-4"
               >
-                Namo Labs
+                Rebellion
               </motion.p>
               <motion.h2
                 initial={{ opacity: 0, y: 20 }}

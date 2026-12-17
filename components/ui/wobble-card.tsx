@@ -53,7 +53,7 @@ export function WobbleCard({ children, containerClassName, className }: WobbleCa
         <div
           className="pointer-events-none absolute inset-0 z-20 rounded-2xl opacity-20"
           style={{
-            background: `radial-gradient(circle at ${50 + mousePos.x * 50}% ${50 + mousePos.y * 50}%, rgba(59,91,255,0.4), transparent 60%)`,
+            background: `radial-gradient(circle at ${50 + mousePos.x * 50}% ${50 + mousePos.y * 50}%, rgba(252,10,1,0.35), transparent 60%)`,
           }}
         />
       )}

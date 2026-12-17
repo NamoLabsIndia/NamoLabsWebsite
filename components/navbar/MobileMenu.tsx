@@ -67,7 +67,7 @@ export default function MobileMenu({ onCloseAction }: MobileMenuProps) {
       className="fixed inset-0 z-50 bg-white overflow-y-auto"
     >
       <div className="px-6 py-5 flex items-center justify-between border-b border-gray-100">
-        <span className="font-spartan font-bold text-[20px] tracking-tight text-namo-black leading-none">Namo Labs</span>
+        <img src="/rebellion-logo.png" alt="Rebellion" className="h-[22px] w-auto object-contain" />
         <button onClick={onCloseAction} className="p-2 w-12 h-12 flex items-center justify-center text-gray-500 hover:text-namo-black">
           <X size={24} />
         </button>
@@ -146,7 +146,7 @@ export default function MobileMenu({ onCloseAction }: MobileMenuProps) {
         <Link
           href="/contact"
           onClick={onCloseAction}
-          className="flex items-center justify-center gap-2 bg-namo-black text-white text-[15px] font-medium px-6 py-3.5 min-h-[52px] rounded-full w-full hover:bg-gray-800 transition-colors"
+          className="flex items-center justify-center gap-2 bg-accent text-white text-[15px] font-medium px-6 py-3.5 min-h-[52px] rounded-full w-full hover:bg-accent-hover transition-colors"
         >
           Contact Us <ArrowRight size={16} />
         </Link>

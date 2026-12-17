@@ -6,7 +6,7 @@ import OurBelief from "@/components/about/OurBelief";
 import WhatWeBuild from "@/components/about/WhatWeBuild";
 
 export const metadata = {
-  title: "About Us - Namo Labs",
+  title: "About Us - Rebellion",
   description: "Driving Technology for Mankind.",
 };
 

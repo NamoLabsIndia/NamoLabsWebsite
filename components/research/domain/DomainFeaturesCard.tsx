@@ -33,7 +33,7 @@ export default function DomainFeaturesCard({ data }: { data: DomainData }) {
 
             return (
               <div key={idx} className={`p-8 lg:p-10 flex flex-col items-center text-center ${borderClasses}`}>
-                <div className="w-14 h-14 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center mb-6">
+                <div className="w-14 h-14 rounded-2xl bg-red-50 text-accent flex items-center justify-center mb-6">
                   <Icon size={28} strokeWidth={1.5} />
                 </div>
                 <h3 className="text-slate-900 font-bold mb-4 text-[15px]">

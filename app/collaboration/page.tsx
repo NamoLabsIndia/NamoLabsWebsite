@@ -4,8 +4,8 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
 export const metadata = {
-  title: "Research Collaboration - Namo Labs",
-  description: "Partner with Namo Labs on deep research and protocol engineering.",
+  title: "Research Collaboration - Rebellion",
+  description: "Partner with Rebellion on deep research and protocol engineering.",
 };
 
 export default function CollaborationPage() {

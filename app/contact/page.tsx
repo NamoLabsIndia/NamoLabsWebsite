@@ -15,7 +15,7 @@ const labelCls = "block text-xs font-bold text-namo-black mb-1.5";
 const Req = () => <span className="text-accent ml-0.5">*</span>;
 
 const contactRows = [
-  { icon: <Mail size={20} />,   label: "Email",    value: "info@namolabs.in" },
+  { icon: <Mail size={20} />,   label: "Email",    value: "info@rebellion.in" },
   { icon: <Phone size={20} />,  label: "Phone",    value: "+91 6381141795" },
   { icon: <MapPin size={20} />, label: "Location", value: "Chennai, Tamil Nadu, India" },
 ];
@@ -120,11 +120,11 @@ export default function ContactPage() {
     <section className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden px-4 pt-20 pb-10 sm:px-6">
       {/* ── Flowing blue-wave background ── */}
       <div className="absolute inset-0 -z-10">
-        <div className="absolute inset-0 bg-gradient-to-b from-[#f4f6ff] via-white to-white" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#fff4f4] via-white to-white" />
         <div
           className="absolute inset-0 bg-no-repeat opacity-60"
           style={{
-            backgroundImage: "url('/hero-bg.jpg')",
+            backgroundImage: "url('/hero-bg-red.jpg')",
             backgroundSize: "cover",
             backgroundPosition: "center bottom",
           }}
@@ -291,7 +291,7 @@ export default function ContactPage() {
                       className={`inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-bold transition-all duration-300 w-full sm:w-auto ${
                         isSubmitDisabled 
                           ? "bg-gray-100 text-gray-400 cursor-not-allowed" 
-                          : "bg-accent text-white hover:bg-[#324ce6] shadow-lg shadow-accent/25 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-accent/30"
+                          : "bg-accent text-white hover:bg-accent-hover shadow-lg shadow-accent/25 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-accent/30"
                       }`}
                     >
                       {loading ? 'Sending...' : 'Send Message'} {!loading && <ArrowRight size={16} />}

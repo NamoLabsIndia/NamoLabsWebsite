@@ -35,7 +35,7 @@ export default function OurBelief() {
               <div className="w-12 h-1 bg-accent mb-6" />
               
               <p className="text-gray-600 text-lg md:text-[18px] leading-[1.7] font-medium max-w-[480px]">
-                At Namo Labs, we build with purpose.<br />
+                At Rebellion, we build with purpose.<br />
                 Every line of code, every system, and every solution is designed to make a positive and lasting impact on humanity.
               </p>
             </div>

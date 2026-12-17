@@ -26,7 +26,7 @@ export default function PhotoSlot({
 
   return (
     <div
-      className={`relative overflow-hidden bg-gradient-to-br from-[#dfe6ff] via-[#eef1ff] to-[#c9d6ff] ${className}`}
+      className={`relative overflow-hidden bg-gradient-to-br from-[#ffe2e2] via-[#fff0f0] to-[#fecaca] ${className}`}
     >
       {!failed && (
         // eslint-disable-next-line @next/next/no-img-element

@@ -53,7 +53,7 @@ export async function POST(request: Request) {
     const info = await transporter.sendMail({
       from: `"${name || 'Website User'}" <${process.env.EMAIL_USER}>`, // Use authenticated email as sender
       replyTo: email, // Set reply-to as the user's email
-      to: 'info@namolabs.in', // Always send to this address
+      to: process.env.CONTACT_EMAIL || 'info@rebellion.in', // Always send to this address
       subject: subject,
       html: htmlContent,
     });

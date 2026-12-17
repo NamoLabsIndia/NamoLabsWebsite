@@ -4,7 +4,7 @@ import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import { ArrowRight, Mail } from "lucide-react";
 
 export const metadata = {
-  title: "Careers - Namo Labs",
+  title: "Careers - Rebellion",
   description: "Join us in building the future of technology.",
 };
 
@@ -23,7 +23,7 @@ export default function CareersPage() {
         <div className="max-w-4xl mx-auto px-6 text-center">
           
           <p className="text-[12px] font-bold tracking-[0.15em] text-accent uppercase mb-6">
-            CAREERS AT NAMO LABS
+            CAREERS AT REBELLION
           </p>
           
           <h1 className="text-4xl md:text-5xl lg:text-[64px] font-bold text-namo-black tracking-tight leading-[1.1] mb-8">
@@ -35,7 +35,7 @@ export default function CareersPage() {
             We are a team of researchers, engineers, and problem-solvers dedicated to creating technologies that strengthen society and protect digital infrastructure. If you're passionate about cryptography, blockchain, AI, quantum computing, or cloud systems, we want to hear from you.
           </p>
 
-          <div className="bg-[#f4f7ff] rounded-[32px] p-10 md:p-16 border border-blue-50 relative overflow-hidden">
+          <div className="bg-[#fff4f4] rounded-[32px] p-10 md:p-16 border border-red-50 relative overflow-hidden">
             {/* Background elements */}
             <div className="absolute top-0 right-0 w-64 h-64 bg-white/40 rounded-full blur-3xl -translate-y-1/2 translate-x-1/4 pointer-events-none" />
             <div className="absolute bottom-0 left-0 w-64 h-64 bg-accent/5 rounded-full blur-3xl translate-y-1/2 -translate-x-1/4 pointer-events-none" />
@@ -52,8 +52,8 @@ export default function CareersPage() {
               </p>
               
               <a
-                href="mailto:info@namolabs.in"
-                className="inline-flex items-center gap-2 bg-accent text-white font-semibold px-8 py-4 rounded-full text-[14px] hover:bg-[#2f4be0] transition-colors shadow-lg shadow-accent/20"
+                href="mailto:info@rebellion.in"
+                className="inline-flex items-center gap-2 bg-accent text-white font-semibold px-8 py-4 rounded-full text-[14px] hover:bg-accent-hover transition-colors shadow-lg shadow-accent/20"
               >
                 Email your resume <ArrowRight size={16} />
               </a>

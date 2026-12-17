@@ -121,12 +121,12 @@ export default function CountdownSection() {
 
   return (
     <section id="qscl-timer" className="py-32 relative overflow-hidden" style={{
-      background: "linear-gradient(to bottom, #FAFAFA 0%, transparent 100px), radial-gradient(160% 160% at 50% -20%, #ffffff 40%, #e0e7ff 100%)",
+      background: "linear-gradient(to bottom, #FDFBFB 0%, transparent 100px), radial-gradient(160% 160% at 50% -20%, #ffffff 40%, #ffe4e4 100%)",
     }}>
 
       {/* Soft glow orbs */}
-      <div className="absolute bottom-0 left-1/4 w-96 h-96 bg-blue-200/40 rounded-full blur-[100px] pointer-events-none" />
-      <div className="absolute top-0 right-1/4 w-72 h-72 bg-indigo-100/50 rounded-full blur-[80px] pointer-events-none" />
+      <div className="absolute bottom-0 left-1/4 w-96 h-96 bg-red-200/40 rounded-full blur-[100px] pointer-events-none" />
+      <div className="absolute top-0 right-1/4 w-72 h-72 bg-rose-100/50 rounded-full blur-[80px] pointer-events-none" />
 
       <div className="relative max-w-4xl mx-auto px-6 text-center z-10">
 
@@ -198,7 +198,7 @@ export default function CountdownSection() {
         >
           <button
             onClick={() => setIsModalOpen(true)}
-            className="group inline-flex items-center justify-center gap-3 bg-[#0A0A0A] text-white font-medium px-9 py-4 rounded-full text-[15px] hover:bg-gray-800 transition-colors shadow-lg shadow-blue-900/10"
+            className="group inline-flex items-center justify-center gap-3 bg-accent text-white font-medium px-9 py-4 rounded-full text-[15px] hover:bg-accent-hover transition-colors shadow-lg shadow-red-900/15"
           >
             Request Early Access
             <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
@@ -274,14 +274,14 @@ export default function CountdownSection() {
                           onClick={() => setSelectedForm("enterprise")}
                           className="group relative overflow-hidden rounded-[24px] border border-gray-100 p-6 sm:p-8 hover:border-accent/30 hover:shadow-xl hover:shadow-accent/5 transition-all bg-gradient-to-b from-white to-gray-50/50 cursor-pointer"
                         >
-                          <div className="w-14 h-14 bg-blue-50 text-accent rounded-full flex items-center justify-center mb-6">
+                          <div className="w-14 h-14 bg-red-50 text-accent rounded-full flex items-center justify-center mb-6">
                             <Building size={26} />
                           </div>
                           <h4 className="text-xl font-bold text-namo-black mb-2">For Enterprises</h4>
                           <p className="text-sm text-gray-500 mb-8 leading-relaxed">
                             Integrate QSCL into your enterprise architecture. Dedicated support, custom integrations, and priority onboarding.
                           </p>
-                          <span className="inline-flex items-center gap-2 text-[14px] font-semibold text-accent group-hover:text-blue-700 transition-colors">
+                          <span className="inline-flex items-center gap-2 text-[14px] font-semibold text-accent group-hover:text-red-700 transition-colors">
                             Apply as Enterprise <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
                           </span>
                         </div>
@@ -291,14 +291,14 @@ export default function CountdownSection() {
                           onClick={() => setSelectedForm("developer")}
                           className="group relative overflow-hidden rounded-[24px] border border-gray-100 p-6 sm:p-8 hover:border-accent/30 hover:shadow-xl hover:shadow-accent/5 transition-all bg-gradient-to-b from-white to-gray-50/50 cursor-pointer"
                         >
-                          <div className="w-14 h-14 bg-blue-50 text-accent rounded-full flex items-center justify-center mb-6">
+                          <div className="w-14 h-14 bg-red-50 text-accent rounded-full flex items-center justify-center mb-6">
                             <User size={26} />
                           </div>
                           <h4 className="text-xl font-bold text-namo-black mb-2">For Developers</h4>
                           <p className="text-sm text-gray-500 mb-8 leading-relaxed">
                             Get early access to our SDKs and APIs. Build quantum-secure applications on top of the TierraTrace network.
                           </p>
-                          <span className="inline-flex items-center gap-2 text-[14px] font-semibold text-accent group-hover:text-blue-700 transition-colors">
+                          <span className="inline-flex items-center gap-2 text-[14px] font-semibold text-accent group-hover:text-red-700 transition-colors">
                             Join Waitlist <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
                           </span>
                         </div>
@@ -443,7 +443,7 @@ function FlipUnit({ value, label }: { value: number; label: string }) {
 
 const FlipColon = () => (
   <div className="flex flex-col gap-3 pb-8">
-    <div className="w-2 sm:w-3 h-2 sm:h-3 rounded-full bg-accent/80 shadow-[0_0_10px_rgba(59,91,255,0.5)]" />
-    <div className="w-2 sm:w-3 h-2 sm:h-3 rounded-full bg-accent/80 shadow-[0_0_10px_rgba(59,91,255,0.5)]" />
+    <div className="w-2 sm:w-3 h-2 sm:h-3 rounded-full bg-accent/80 shadow-[0_0_10px_rgba(252,10,1,0.5)]" />
+    <div className="w-2 sm:w-3 h-2 sm:h-3 rounded-full bg-accent/80 shadow-[0_0_10px_rgba(252,10,1,0.5)]" />
   </div>
 );

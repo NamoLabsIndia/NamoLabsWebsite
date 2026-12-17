@@ -19,16 +19,16 @@ export default function Hero() {
   return (
     <section className="relative min-h-screen flex flex-col items-center justify-center text-center overflow-hidden px-6 pt-32 pb-24">
 
-      {/* ── Flowing blue-wave background (image from design) ── */}
+      {/* ── Flowing red-wave background ── */}
       <div className="absolute inset-0 -z-10">
         {/* Base wash so the top stays light behind the headline */}
-        <div className="absolute inset-0 bg-gradient-to-b from-[#f4f6ff] via-white to-white" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#fff4f4] via-white to-white" />
 
-        {/* The blue silk-wave image, anchored to the bottom of the hero */}
+        {/* The red silk-wave image, anchored to the bottom of the hero */}
         <div
-          className="absolute inset-0 bg-no-repeat opacity-70"
+          className="absolute inset-0 bg-no-repeat opacity-75"
           style={{
-            backgroundImage: "url('/hero-bg.jpg')",
+            backgroundImage: "url('/hero-bg-red.jpg')",
             backgroundSize: "cover",
             backgroundPosition: "center bottom",
           }}

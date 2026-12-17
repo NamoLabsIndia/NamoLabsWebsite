@@ -7,7 +7,7 @@ import IndustriesGrid from "@/components/consulting/IndustriesGrid";
 import ConsultingCTA from "@/components/consulting/ConsultingCTA";
 
 export const metadata = {
-  title: "Consulting | Namo Labs",
+  title: "Consulting | Rebellion",
   description: "Research-Backed Consulting for Tomorrow’s Technology.",
 };
 

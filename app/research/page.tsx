@@ -5,7 +5,7 @@ import ResearchDomainsGrid from "@/components/research/ResearchDomainsGrid";
 import ResearchUpdatesList from "@/components/research/ResearchUpdatesList";
 
 export const metadata = {
-  title: "Research | Namo Labs",
+  title: "Research | Rebellion",
   description: "Deep Research. Real World Impact. We conduct deep, interdisciplinary research to solve the hardest problems.",
 };
 

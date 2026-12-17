@@ -15,7 +15,7 @@ const TESTIMONIALS = [
     role: "Head of Global Supply Chain, Luxe Threads Textile Co.",
   },
   {
-    quote: "Partnering with Namo Labs on the PQC research worklet allowed us to successfully future-proof our enterprise IT solutions. Their cryptography expertise puts our infrastructure years ahead of the curve.",
+    quote: "Partnering with Rebellion on the PQC research worklet allowed us to successfully future-proof our enterprise IT solutions. Their cryptography expertise puts our infrastructure years ahead of the curve.",
     author: "Dr. Elena Rostova",
     role: "Chief Technology Officer, Vertex IT Solutions",
   },
