@@ -15,6 +15,7 @@ import {
   Lock,
   Users,
   Globe,
+  Workflow,
 } from "lucide-react";
 import React from "react";
 
@@ -114,13 +115,13 @@ export const consultingItems: NavSection[] = [
       {
         label: "AI & Data Analytics",
         description: "Unlock data value with AI-powered insights.",
-        href: "/consulting/ai-data",
+        href: "/consulting#ai-analytics",
         icon: <BarChart3 size={18} className="text-accent" />,
       },
       {
         label: "Cybersecurity",
         description: "Strengthen resilience with end-to-end security.",
-        href: "/consulting/cybersecurity",
+        href: "/consulting#cybersecurity",
         icon: <Shield size={18} className="text-accent" />,
       },
       {
@@ -153,6 +154,12 @@ export const consultingItems: NavSection[] = [
         href: "/consulting#sustainability",
         icon: <Leaf size={18} className="text-accent" />,
       },
+      {
+        label: "Our Process",
+        description: "The six phases every engagement runs through.",
+        href: "/process",
+        icon: <Workflow size={18} className="text-accent" />,
+      },
     ],
   },
 ];
@@ -174,10 +181,10 @@ export const companyItems: NavSection[] = [
         icon: <Users size={18} className="text-accent" />,
       },
       {
-        label: "Careers",
-        description: "Join us in building the future of technology.",
-        href: "/careers",
-        icon: <Briefcase size={18} className="text-accent" />,
+        label: "Insights",
+        description: "Technical writing from our research team.",
+        href: "/insights",
+        icon: <Newspaper size={18} className="text-accent" />,
       },
     ],
   },

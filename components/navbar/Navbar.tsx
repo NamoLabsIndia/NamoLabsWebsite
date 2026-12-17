@@ -16,12 +16,14 @@ const topNavItems = [
   { label: "Research",   key: "research",   hasDropdown: true, href: "/research" },
   { label: "Consulting", key: "consulting", hasDropdown: true, href: "/consulting" },
   { label: "Company",    key: "company",    hasDropdown: true, href: "/about" },
+  { label: "Careers",    key: "careers",    hasDropdown: false, href: "/careers" },
 ];
 
 export default function Navbar() {
   const [scrolled, setScrolled]     = useState(false);
   const [activeMenu, setActiveMenu] = useState<string | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [mounted, setMounted]       = useState(false);
   const navRef = useRef<HTMLDivElement>(null);
   const pathname = usePathname();
 
@@ -30,6 +32,7 @@ export default function Navbar() {
   const isTransparent = isConsulting && activeMenu === null;
 
   useEffect(() => {
+    setMounted(true);
     const handleScroll = () => setScrolled(window.scrollY > 20);
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
@@ -45,6 +48,11 @@ export default function Navbar() {
     document.addEventListener("mousedown", handler);
     return () => document.removeEventListener("mousedown", handler);
   }, []);
+
+  // Only hide after client hydration to prevent server/client mismatch
+  if (mounted && pathname?.startsWith("/admin")) {
+    return null;
+  }
 
   return (
     <>

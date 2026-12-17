@@ -7,9 +7,14 @@ import IndustriesGrid from "@/components/consulting/IndustriesGrid";
 import ConsultingCTA from "@/components/consulting/ConsultingCTA";
 
 export const metadata = {
-  title: "Consulting | Rebellion",
-  description: "Research-Backed Consulting for Tomorrow’s Technology.",
+  title: "Consulting",
+  description: "Research-backed technology consulting in AI, blockchain, cybersecurity, cloud, enterprise digital transformation, networking, and sustainability. Rebellion helps organisations navigate the frontier of deep tech.",
+  alternates: {
+    canonical: "https://rebellion.in/consulting",
+  },
 };
+
+const BASE_URL = "https://rebellion.in";
 
 const SERVICES_DATA = [
   {
@@ -55,7 +60,7 @@ const SERVICES_DATA = [
     id: "cloud",
     title: "Modern Cloud Infrastructure",
     description: "Scalable cloud strategies covering Cloud Migration, Kubernetes, DevOps, Microservices, Multi-cloud and Cloud Security.",
-    illustrationSrc: "/image%205.png",
+    illustrationSrc: "/image%205.jpg",
     reverseLayout: true,
     capabilities: [
       { title: "Cloud Migration", description: "Execute seamless, zero-downtime migrations of legacy on-premise systems to modern cloud infrastructure like AWS, GCP, or Azure utilizing proven refactoring methodologies.", image: "/segment%20sub%20logo/Cloud%20Migration.jpg" },
@@ -105,9 +110,30 @@ const SERVICES_DATA = [
   }
 ];
 
+const servicesSchema = {
+  "@context": "https://schema.org",
+  "@graph": SERVICES_DATA.map((service) => ({
+    "@type": "Service",
+    "@id": `${BASE_URL}/consulting#${service.id}`,
+    name: service.title,
+    description: service.description,
+    provider: {
+      "@type": "Organization",
+      name: "Rebellion",
+      url: BASE_URL,
+    },
+    areaServed: "Worldwide",
+    url: `${BASE_URL}/consulting#${service.id}`,
+  })),
+};
+
 export default function ConsultingPage() {
   return (
     <main className="min-h-screen bg-white">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesSchema) }}
+      />
       <ConsultingHero />
       <ServicesGrid />
       

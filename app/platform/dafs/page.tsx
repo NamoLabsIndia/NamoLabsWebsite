@@ -3,15 +3,19 @@ import Link from "next/link";
 import { ArrowLeft, Rocket } from "lucide-react";
 
 export const metadata = {
-  title: "DAFS™ - Rebellion",
-  description: "Digital Asset Forensics Suite. Launching soon.",
+  title: "DAFS™ — Digital Asset Forensics Suite",
+  description: "DAFS™ by Rebellion is a forthcoming Digital Asset Forensics Suite for investigating blockchain transactions, tracing illicit funds, and delivering forensic intelligence.",
+  robots: { index: false, follow: false },
+  alternates: {
+    canonical: "https://rebellion.in/platform/dafs",
+  },
 };
 
 export default function DafsPage() {
   return (
     <main className="bg-white min-h-screen flex items-center justify-center pt-[104px]">
       <div className="text-center px-6">
-        <div className="w-20 h-20 bg-[#fff4f4] text-accent rounded-full flex items-center justify-center mx-auto mb-8">
+        <div className="w-20 h-20 bg-[#FFF4F4] text-accent rounded-full flex items-center justify-center mx-auto mb-8">
           <Rocket size={32} strokeWidth={1.5} />
         </div>
         <h1 className="text-4xl md:text-5xl font-bold text-namo-black tracking-tight mb-6">

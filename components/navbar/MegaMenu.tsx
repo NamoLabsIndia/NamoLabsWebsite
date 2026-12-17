@@ -52,7 +52,7 @@ function FeaturedCard({
 /* ────────────────────── PLATFORM ────────────────────── */
 const platformProducts = [
   {
-    icon: <img src="/qscl-logo-transparent.png" alt="QSCL" className="w-5 h-5 object-contain" />,
+    icon: <img src="/qscl-logo-transparent.png" alt="QSCL" width={20} height={20} className="w-5 h-5 object-contain" />,
     label: "QSCL™",
     sub: "Quantum-Safe Communication Layer",
     href: "/#qscl-timer",
@@ -158,8 +158,8 @@ const researchCards = [
   {
     gradient: "linear-gradient(135deg, #DC2626 0%, #1a0808 100%)",
     label: "OPEN RESEARCH",
-    title: "Papers & Publications",
-    href: "/research/papers",
+    title: "Explore Our Research",
+    href: "/research",
   },
 ];
 
@@ -251,6 +251,15 @@ function ConsultingMenu() {
               </Link>
             ))}
           </div>
+
+          {/* /process was previously reachable only from the footer and a link
+              partway down /consulting. It belongs in the menu that owns it. */}
+          <Link
+            href="/process"
+            className="inline-flex items-center gap-1 text-[11px] text-accent font-semibold mt-5 hover:underline underline-offset-2"
+          >
+            How we work — our six-phase process <ArrowUpRight size={11} />
+          </Link>
         </div>
 
         {/* Right — featured card + CTA */}

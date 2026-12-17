@@ -6,8 +6,11 @@ import OurBelief from "@/components/about/OurBelief";
 import WhatWeBuild from "@/components/about/WhatWeBuild";
 
 export const metadata = {
-  title: "About Us - Rebellion",
-  description: "Driving Technology for Mankind.",
+  title: "About Us",
+  description: "Rebellion is an independent deep-tech research and engineering organisation building foundational infrastructure in post-quantum cryptography, blockchain, AI, and quantum technologies — for humanity.",
+  alternates: {
+    canonical: "https://rebellion.in/about",
+  },
 };
 
 export default function AboutPage() {

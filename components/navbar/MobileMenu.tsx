@@ -38,6 +38,7 @@ const navGroups = [
       { label: "Enterprise Solutions", href: "/consulting#enterprise" },
       { label: "Network Solutions", href: "/consulting#network" },
       { label: "Sustainability Services", href: "/consulting#sustainability" },
+      { label: "Our Process", href: "/process" },
     ],
   },
   {
@@ -45,7 +46,7 @@ const navGroups = [
     href: "/about",
     children: [
       { label: "About", href: "/about" },
-      { label: "Careers", href: "/careers" },
+      { label: "Team", href: "/team" },
     ],
   },
   { label: "Careers", href: "/careers" },

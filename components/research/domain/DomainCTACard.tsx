@@ -1,10 +1,15 @@
 import React from 'react';
+import Link from 'next/link';
 import { DomainData } from '@/lib/data/researchDomains';
 import { ArrowRight, Bell } from 'lucide-react';
 
 export default function DomainCTACard({ data }: { data: DomainData }) {
   const isWaitlist = data.ctaButtonText.toLowerCase().includes('stay tuned');
   const ButtonIcon = data.ctaButtonIcon ? (isWaitlist ? Bell : ArrowRight) : null;
+
+  const targetHref = isWaitlist
+    ? `/contact?subject=${encodeURIComponent(`${data.tag} Research Inquiry`)}`
+    : '/collaboration';
 
   return (
     <div className="bg-[#FFF8F8] border-2 border-red-100/70 rounded-[24px] shadow-[0_8px_32px_rgba(252,10,1,0.03)] overflow-hidden">
@@ -24,10 +29,13 @@ export default function DomainCTACard({ data }: { data: DomainData }) {
             {data.ctaDescription}
           </p>
 
-          <button className="flex items-center gap-3 bg-slate-900 hover:bg-black text-white px-6 py-3 rounded-full text-sm font-semibold transition-transform hover:scale-105 duration-300">
+          <Link
+            href={targetHref}
+            className="inline-flex items-center gap-3 bg-slate-900 hover:bg-black text-white px-6 py-3 rounded-full text-sm font-semibold transition-transform hover:scale-105 duration-300"
+          >
             {data.ctaButtonText}
             {ButtonIcon && <ButtonIcon size={16} strokeWidth={2.5} />}
-          </button>
+          </Link>
         </div>
 
         {/* Right Column (Value Props Grid) */}
@@ -40,9 +48,9 @@ export default function DomainCTACard({ data }: { data: DomainData }) {
                   <div className="w-10 h-10 rounded-xl bg-red-50/80 text-accent flex items-center justify-center flex-shrink-0">
                     <Icon size={20} strokeWidth={2} />
                   </div>
-                  <h4 className="text-slate-900 font-bold text-sm leading-tight">
+                  <h3 className="text-slate-900 font-bold text-sm leading-tight">
                     {prop.title}
-                  </h4>
+                  </h3>
                 </div>
                 <p className="text-slate-500 text-[13px] leading-relaxed">
                   {prop.description}
