@@ -42,7 +42,7 @@ export default function Footer() {
               </div>
             </dl>
             <motion.span
-              className="logo-mark mt-16 w-[min(78%,340px)] text-char lg:mt-auto"
+              className="logo-name mt-16 w-[min(100%,460px)] text-char lg:mt-auto"
               role="img"
               aria-label="Rebellion"
               initial={{ y: 80, opacity: 0 }}

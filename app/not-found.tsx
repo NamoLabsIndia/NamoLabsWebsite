@@ -5,7 +5,7 @@ export default function NotFound() {
     <div className="site flex min-h-screen flex-col bg-paper text-char">
       <div className="flex flex-1 flex-col justify-between px-5 py-8 md:px-8">
         <Link href="/" aria-label="Rebellion home">
-          <span className="logo-mark w-[110px] text-rb" />
+          <span className="logo-name w-[150px] text-rb" />
         </Link>
         <div>
           <p className="display text-[clamp(120px,24vw,360px)] leading-none text-rb">404</p>

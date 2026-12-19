@@ -37,7 +37,7 @@ export default function LegalDocument({
     <div className="relative min-h-screen bg-paper pb-40 pt-32 text-char">
       <div className="max-w-3xl px-5 md:px-8 lg:ml-[37.5%]">
         <Link href="/" aria-label="Rebellion home" className="absolute left-5 top-6 md:left-8 md:top-8">
-          <span className="logo-mark w-[96px] text-rb" />
+          <span className="logo-name w-[140px] text-rb" />
         </Link>
         <p className="label text-rb mb-4">
           Legal
