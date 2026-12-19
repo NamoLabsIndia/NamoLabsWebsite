@@ -1,47 +1,31 @@
 "use client";
 
-import React, { useEffect } from "react";
 import Link from "next/link";
-import { ArrowRight, RotateCcw, AlertTriangle } from "lucide-react";
+import { useEffect } from "react";
 
-export default function Error({
-  error,
-  reset,
-}: {
-  error: Error & { digest?: string };
-  reset: () => void;
-}) {
+export default function Error({ error, reset }: { error: Error & { digest?: string }; reset: () => void }) {
   useEffect(() => {
     console.error("Application Error:", error);
   }, [error]);
 
   return (
-    <main className="min-h-screen pt-44 pb-24 bg-white flex items-center justify-center px-6">
-      <div className="max-w-xl mx-auto text-center">
-        <div className="w-16 h-16 rounded-2xl bg-amber-50 text-amber-600 flex items-center justify-center mx-auto mb-6 border border-amber-100">
-          <AlertTriangle size={32} strokeWidth={1.75} />
-        </div>
-        <h1 className="text-3xl sm:text-4xl font-bold text-namo-black tracking-tight mb-4">
-          Something went wrong
+    <div className="site flex min-h-screen items-center bg-paper px-5 text-char md:px-8">
+      <div className="max-w-2xl">
+        <h1 className="display text-[clamp(36px,5vw,72px)]">
+          Something <span className="text-rb">went wrong.</span>
         </h1>
-        <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-8">
-          An unexpected error occurred while loading this page. You can try refreshing or returning to the homepage.
+        <p className="mt-5 text-[12px] leading-[1.6]">
+          An unexpected error occurred while loading this page. Try again, or head back home.
         </p>
-        <div className="flex flex-wrap items-center justify-center gap-4">
-          <button
-            onClick={() => reset()}
-            className="inline-flex items-center gap-2 bg-[#0A0A0A] text-white font-medium text-sm px-6 py-3 rounded-full hover:bg-gray-800 transition-colors shadow-md"
-          >
-            <RotateCcw size={15} /> Try Again
+        <div className="mt-8 flex flex-wrap gap-2">
+          <button type="button" onClick={() => reset()} className="label inline-flex h-9 items-center bg-rb px-4 text-white hover:bg-char">
+            Try again
           </button>
-          <Link
-            href="/"
-            className="inline-flex items-center gap-2 bg-gray-50 text-gray-700 font-medium text-sm px-6 py-3 rounded-full border border-gray-200 hover:bg-gray-100 transition-colors"
-          >
-            Return Home <ArrowRight size={15} />
+          <Link href="/" className="label inline-flex h-9 items-center bg-char px-4 text-white hover:bg-rb">
+            Return home
           </Link>
         </div>
       </div>
-    </main>
+    </div>
   );
 }

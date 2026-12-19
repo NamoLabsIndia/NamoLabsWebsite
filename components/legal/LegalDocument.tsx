@@ -1,4 +1,5 @@
 import React from "react";
+import Link from "next/link";
 
 export interface LegalSection {
   heading: string;
@@ -9,13 +10,13 @@ export interface LegalSection {
 // (the project has no @tailwindcss/typography, so prose is styled explicitly).
 export function LegalP({ children }: { children: React.ReactNode }) {
   return (
-    <p className="text-[15px] text-gray-600 leading-relaxed mb-4">{children}</p>
+    <p className="text-[13px] text-char/80 leading-[1.7] mb-4">{children}</p>
   );
 }
 
 export function LegalList({ children }: { children: React.ReactNode }) {
   return (
-    <ul className="list-disc pl-5 text-[15px] text-gray-600 leading-relaxed mb-4 space-y-2">
+    <ul className="list-disc pl-5 text-[13px] text-char/80 leading-[1.7] mb-4 space-y-2">
       {children}
     </ul>
   );
@@ -33,15 +34,18 @@ export default function LegalDocument({
   sections: LegalSection[];
 }) {
   return (
-    <main className="min-h-screen pt-32 pb-24 bg-white selection:bg-red-100">
-      <div className="max-w-3xl mx-auto px-6">
-        <p className="text-xs font-bold tracking-[0.2em] text-accent uppercase mb-4">
+    <div className="relative min-h-screen bg-paper pb-40 pt-32 text-char">
+      <div className="max-w-3xl px-5 md:px-8 lg:ml-[37.5%]">
+        <Link href="/" aria-label="Rebellion home" className="absolute left-5 top-6 md:left-8 md:top-8">
+          <span className="logo-mark w-[96px] text-rb" />
+        </Link>
+        <p className="label text-rb mb-4">
           Legal
         </p>
-        <h1 className="text-4xl sm:text-5xl font-extrabold text-namo-black leading-[1.1] tracking-tight mb-4">
+        <h1 className="display text-[clamp(34px,4vw,60px)] mb-4">
           {title}
         </h1>
-        <p className="text-sm text-gray-500 mb-10 pb-10 border-b border-gray-100">
+        <p className="text-[12px] text-char/55 mb-10 pb-10 border-b border-char/15">
           Last updated: {lastUpdated}
         </p>
 
@@ -50,7 +54,7 @@ export default function LegalDocument({
         <div className="flex flex-col gap-9">
           {sections.map((section, i) => (
             <section key={i}>
-              <h2 className="text-xl font-bold text-namo-black mb-3">
+              <h2 className="display text-[19px] mb-3">
                 {section.heading}
               </h2>
               {section.body}
@@ -58,6 +62,6 @@ export default function LegalDocument({
           ))}
         </div>
       </div>
-    </main>
+    </div>
   );
 }

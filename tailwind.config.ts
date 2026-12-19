@@ -2,47 +2,62 @@ import type { Config } from "tailwindcss";
 
 const config: Config = {
   content: [
-    "./pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./components/**/*.{js,ts,jsx,tsx,mdx}",
     "./app/**/*.{js,ts,jsx,tsx,mdx}",
   ],
   theme: {
     extend: {
       fontFamily: {
-        spartan: ["var(--font-league-spartan)"],
+        sans: ["var(--font-sans)", "system-ui", "sans-serif"],
+        display: ["var(--font-display)", "var(--font-sans)", "system-ui", "sans-serif"],
+        mono: ["var(--font-mono)", "ui-monospace", "SFMono-Regular", "monospace"],
+        spartan: ["var(--font-display)", "system-ui", "sans-serif"],
       },
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        // Brand red sampled from the supplied Rebellion logo.
         accent: "#FC0A01",
         "accent-hover": "#D90800",
         "accent-light": "#FFF0F0",
-        "rebellion-black": "#0A0A0A",
-        "rebellion-gray": "#F8F5F5",
-        "rebellion-faint": "#FDFBFB",
+        ink: {
+          950: "#0B0B0B",
+          900: "#121212",
+          850: "#171717",
+          800: "#1C1C1C",
+          700: "#262626",
+          600: "#333333",
+        },
+        mist: "#C7CDD1",
+        haze: "#E7E4EC",
+        // Marketing site palette (sampled from the layout reference).
+        rb: { DEFAULT: "#E7553D", deep: "#D2452E" },
+        paper: "#FAF8F4",
+        char: { DEFAULT: "#262828", 900: "#1B1C1C", 700: "#3A3C3C" },
+        concrete: "#CFCFCF",
+        // Legacy tokens still used by the internal admin and task pages.
         "namo-black": "#0A0A0A",
         "namo-gray": "#F8F5F5",
         "namo-faint": "#FDFBFB",
+        "rebellion-black": "#0A0A0A",
       },
-      animation: {
-        "logo-scroll": "logoScroll 30s linear infinite",
-        "float": "float 6s ease-in-out infinite",
-        "blob": "blob 8s ease-in-out infinite",
+      letterSpacing: {
+        crush: "-0.045em",
+      },
+      transitionTimingFunction: {
+        expo: "cubic-bezier(0.16, 1, 0.3, 1)",
       },
       keyframes: {
-        logoScroll: {
+        rise: {
+          "0%": { transform: "translateY(110%)" },
+          "100%": { transform: "translateY(0)" },
+        },
+        marquee: {
           "0%": { transform: "translateX(0)" },
           "100%": { transform: "translateX(-50%)" },
         },
-        float: {
-          "0%, 100%": { transform: "translateY(0px)" },
-          "50%": { transform: "translateY(-20px)" },
-        },
-        blob: {
-          "0%, 100%": { transform: "translate(0px, 0px) scale(1)" },
-          "33%": { transform: "translate(30px, -50px) scale(1.1)" },
-          "66%": { transform: "translate(-20px, 20px) scale(0.9)" },
-        },
+      },
+      animation: {
+        marquee: "marquee 40s linear infinite",
+        "marquee-slow": "marquee 70s linear infinite",
       },
     },
   },

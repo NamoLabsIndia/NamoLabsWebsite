@@ -1,17 +1,35 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import { Be_Vietnam_Pro, League_Spartan } from 'next/font/google';
+import { Be_Vietnam_Pro, Inter_Tight, Tomorrow, IBM_Plex_Mono } from 'next/font/google';
 import Script from "next/script";
 
-const beVietnamPro = Be_Vietnam_Pro({ 
+// Be Vietnam Pro stays the default body face so the internal admin letters
+// render exactly as before; the marketing site switches to Inter Tight.
+const beVietnamPro = Be_Vietnam_Pro({
   weight: ['300', '400', '500', '600', '700', '800'],
   subsets: ["latin"],
 });
 
-const leagueSpartan = League_Spartan({
-  weight: ['400', '500', '600', '700', '800', '900'],
+const interTight = Inter_Tight({
   subsets: ["latin"],
-  variable: '--font-league-spartan',
+  weight: ['300', '400', '500', '600', '700', '800', '900'],
+  variable: '--font-sans',
+  display: 'swap',
+});
+
+// Marketing site faces: a squared techno display face and a monospace body.
+const tomorrow = Tomorrow({
+  subsets: ["latin"],
+  weight: ['400', '500', '600'],
+  variable: '--font-display',
+  display: 'swap',
+});
+
+const plexMono = IBM_Plex_Mono({
+  subsets: ["latin"],
+  weight: ['400', '500'],
+  variable: '--font-mono',
+  display: 'swap',
 });
 
 const BASE_URL = "https://rebellion.in";
@@ -19,27 +37,20 @@ const BASE_URL = "https://rebellion.in";
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
   title: {
-    default: "Rebellion LLP",
+    default: "Rebellion — Driving Technology for mankind",
     template: "%s | Rebellion LLP",
   },
   description:
-    "Rebellion builds secure digital infrastructure — post-quantum cryptography, blockchain, AI, and enterprise systems for governments, businesses, and developers.",
+    "Rebellion is a technology services and product company working across fintech, climate, blockchain, payments and research — makers of TierraTrace and BluPay.",
   keywords: [
-    "quantum security", "blockchain", "AI", "deep tech", "India",
-    "QSCL", "cryptography", "post-quantum", "research lab", "rebellion",
+    "technology services", "fintech", "climate tech", "blockchain", "payments",
+    "offline payments", "BluPay", "TierraTrace", "research", "India", "rebellion",
   ],
   authors: [{ name: "Rebellion", url: BASE_URL }],
   creator: "Rebellion",
   publisher: "Rebellion",
 
-  // Favicon / Icons
-  icons: {
-    icon: [
-      { url: "/rebellion-logo.png", type: "image/png" },
-    ],
-    apple: "/rebellion-logo.png",
-    shortcut: "/rebellion-logo.png",
-  },
+  // Icons come from app/icon.png, app/apple-icon.png and app/favicon.ico.
 
   // Open Graph (for link previews + Google's rich results)
   openGraph: {
@@ -47,15 +58,15 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: BASE_URL,
     siteName: "Rebellion",
-    title: "Rebellion — Deep Tech. For Humanity.",
+    title: "Rebellion — Driving Technology for mankind",
     description:
-      "Building post-quantum cryptography, blockchain, AI, and enterprise technologies for governments and businesses worldwide.",
+      "Technology services and products across fintech, climate, blockchain, payments and research.",
     images: [
       {
-        url: "/rebellion-logo.png",
-        width: 512,
-        height: 512,
-        alt: "Rebellion Logo",
+        url: "/brand/og.png",
+        width: 1200,
+        height: 1200,
+        alt: "Rebellion",
       },
     ],
   },
@@ -63,10 +74,10 @@ export const metadata: Metadata = {
   // Twitter card
   twitter: {
     card: "summary",
-    title: "Rebellion — Deep Tech. For Humanity.",
+    title: "Rebellion — Driving Technology for mankind",
     description:
-      "Building post-quantum cryptography, blockchain, AI and enterprise technologies.",
-    images: ["/rebellion-logo.png"],
+      "Technology services and products across fintech, climate, blockchain, payments and research.",
+    images: ["/brand/og.png"],
   },
 
   // Canonical URL
@@ -97,12 +108,12 @@ const organizationSchema = {
   url: BASE_URL,
   logo: {
     "@type": "ImageObject",
-    url: `${BASE_URL}/rebellion-logo.png`,
+    url: `${BASE_URL}/brand/rebellion-mark.png`,
     width: 512,
     height: 512,
   },
   description:
-    "Rebellion is a deep-tech research and engineering organisation building foundational infrastructure in cryptography, AI, blockchain, and quantum technologies.",
+    "Rebellion is a technology services and product company working across fintech, climate, blockchain, payments and research.",
   foundingDate: "2023",
   foundingLocation: {
     "@type": "Place",
@@ -128,7 +139,7 @@ const organizationSchema = {
     contactType: "customer support",
     areaServed: "Worldwide",
     availableLanguage: "English",
-    url: `${BASE_URL}/contact`,
+    url: `${BASE_URL}/#contact`,
   },
 };
 
@@ -137,7 +148,7 @@ const localBusinessSchema = {
   "@type": "LocalBusiness",
   "@id": `${BASE_URL}/#local-business`,
   name: "Rebellion",
-  description: "Deep-tech research and consulting firm specialising in post-quantum cryptography, blockchain, AI, and enterprise technologies.",
+  description: "Technology services and product company working across fintech, climate, blockchain, payments and research.",
   url: BASE_URL,
   telephone: "+916381141795",
   email: "info@rebellion.in",
@@ -146,8 +157,8 @@ const localBusinessSchema = {
     addressCountry: "IN",
     addressRegion: "Tamil Nadu",
   },
-  logo: `${BASE_URL}/rebellion-logo.png`,
-  image: `${BASE_URL}/rebellion-logo.png`,
+  logo: `${BASE_URL}/brand/rebellion-mark.png`,
+  image: `${BASE_URL}/brand/rebellion-mark.png`,
   priceRange: "$$$$",
   openingHours: "Mo-Fr 09:00-18:00",
   sameAs: [
@@ -160,7 +171,7 @@ const websiteSchema = {
   "@type": "WebSite",
   name: "Rebellion",
   url: BASE_URL,
-  description: "Deep Tech. For Humanity.",
+  description: "Driving Technology for mankind.",
 };
 
 export default function RootLayout({
@@ -169,14 +180,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className="scroll-smooth">
-      <head>
-        {/* Explicit favicon tag for maximum browser/crawler compatibility */}
-        <link rel="icon" href="/rebellion-logo.png" type="image/png" />
-        <link rel="shortcut icon" href="/rebellion-logo.png" type="image/png" />
-        <link rel="apple-touch-icon" href="/rebellion-logo.png" />
-      </head>
-      <body className={`${beVietnamPro.className} ${leagueSpartan.variable} bg-white text-[#1A1A1A] antialiased selection:bg-[#0055FF] selection:text-white`}>
+    <html lang="en">
+      <body className={`${beVietnamPro.className} ${interTight.variable} ${tomorrow.variable} ${plexMono.variable} bg-white text-[#1A1A1A] antialiased selection:bg-accent selection:text-white`}>
         {/* Google Analytics */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-71J4X92HG4"
@@ -219,7 +224,7 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
         />
-        <main>{children}</main>
+        {children}
       </body>
     </html>
   );
