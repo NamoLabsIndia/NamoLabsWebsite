@@ -1,36 +1,28 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import { Be_Vietnam_Pro, Inter_Tight, Tomorrow, IBM_Plex_Mono } from 'next/font/google';
+// Fonts ship with the site (Fontsource, OFL) instead of being fetched from
+// Google at build time, which failed on Vercel's build servers.
+// Be Vietnam Pro is the body face (internal admin letters); Inter Tight is
+// --font-sans; Tomorrow and IBM Plex Mono are the marketing site faces.
+import "@fontsource/be-vietnam-pro/latin-300.css";
+import "@fontsource/be-vietnam-pro/latin-400.css";
+import "@fontsource/be-vietnam-pro/latin-500.css";
+import "@fontsource/be-vietnam-pro/latin-600.css";
+import "@fontsource/be-vietnam-pro/latin-700.css";
+import "@fontsource/be-vietnam-pro/latin-800.css";
+import "@fontsource/inter-tight/latin-300.css";
+import "@fontsource/inter-tight/latin-400.css";
+import "@fontsource/inter-tight/latin-500.css";
+import "@fontsource/inter-tight/latin-600.css";
+import "@fontsource/inter-tight/latin-700.css";
+import "@fontsource/inter-tight/latin-800.css";
+import "@fontsource/inter-tight/latin-900.css";
+import "@fontsource/tomorrow/latin-400.css";
+import "@fontsource/tomorrow/latin-500.css";
+import "@fontsource/tomorrow/latin-600.css";
+import "@fontsource/ibm-plex-mono/latin-400.css";
+import "@fontsource/ibm-plex-mono/latin-500.css";
 import Script from "next/script";
-
-// Be Vietnam Pro stays the default body face so the internal admin letters
-// render exactly as before; the marketing site switches to Inter Tight.
-const beVietnamPro = Be_Vietnam_Pro({
-  weight: ['300', '400', '500', '600', '700', '800'],
-  subsets: ["latin"],
-});
-
-const interTight = Inter_Tight({
-  subsets: ["latin"],
-  weight: ['300', '400', '500', '600', '700', '800', '900'],
-  variable: '--font-sans',
-  display: 'swap',
-});
-
-// Marketing site faces: a squared techno display face and a monospace body.
-const tomorrow = Tomorrow({
-  subsets: ["latin"],
-  weight: ['400', '500', '600'],
-  variable: '--font-display',
-  display: 'swap',
-});
-
-const plexMono = IBM_Plex_Mono({
-  subsets: ["latin"],
-  weight: ['400', '500'],
-  variable: '--font-mono',
-  display: 'swap',
-});
 
 const BASE_URL = "https://rebellion.in";
 
@@ -181,7 +173,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className={`${beVietnamPro.className} ${interTight.variable} ${tomorrow.variable} ${plexMono.variable} bg-white text-[#1A1A1A] antialiased selection:bg-accent selection:text-white`}>
+      <body className="bg-white text-[#1A1A1A] antialiased selection:bg-accent selection:text-white">
         {/* Google Analytics */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-71J4X92HG4"
