@@ -148,6 +148,7 @@ export const menu: { heading: string; links: MenuLink[] }[] = [
   {
     heading: "Company",
     links: [
+      { label: "About us", href: "/about" },
       { label: "Services", href: "/#services" },
       { label: "Principles", href: "/#principles" },
       { label: "Contact", href: "/#contact" },
@@ -156,6 +157,7 @@ export const menu: { heading: string; links: MenuLink[] }[] = [
 ];
 
 export const footerLinks: MenuLink[] = [
+  { label: "About us", href: "/about" },
   { label: "Services", href: "/#services" },
   { label: "Products", href: "/#work" },
   { label: "Principles", href: "/#principles" },
