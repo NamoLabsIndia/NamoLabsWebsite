@@ -93,7 +93,8 @@ body {
 
 /* Brand mark and wordmark as single-colour masks so they follow the palette. */
 .logo-mark,
-.logo-word {
+.logo-word,
+.logo-name {
   display: block;
   background: currentColor;
   -webkit-mask: var(--src) center / contain no-repeat;
@@ -101,6 +102,7 @@ body {
 }
 .logo-mark { --src: url("/brand/rebellion-mark.png"); aspect-ratio: 809 / 421; }
 .logo-word { --src: url("/brand/rebellion-wordmark.png"); aspect-ratio: 1759 / 227; }
+.logo-name { --src: url("/brand/rebellion-name.png"); aspect-ratio: 1331 / 227; }
 
 .site a:focus-visible,
 .site button:focus-visible,

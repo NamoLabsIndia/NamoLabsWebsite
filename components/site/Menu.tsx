@@ -36,10 +36,10 @@ export default function Menu() {
           onClick={() => setOpen(true)}
           aria-expanded={open}
           aria-controls="site-menu"
-          className="label group flex h-8 items-center gap-6 bg-rb px-3 text-char ring-1 ring-char/25 transition-colors hover:bg-char hover:text-white"
+          className="label group flex h-8 items-center gap-3 bg-rb px-3 text-char ring-1 ring-char/25 transition-colors hover:bg-char hover:text-white"
         >
           Menu
-          <span aria-hidden className="flex w-6 flex-col gap-[3px]">
+          <span aria-hidden className="flex w-5 flex-col gap-[3px] sm:w-6">
             <span className="h-px w-full bg-current transition-transform group-hover:translate-x-1" />
             <span className="h-px w-full bg-current" />
             <span className="h-px w-full bg-current transition-transform group-hover:-translate-x-1" />
@@ -48,7 +48,7 @@ export default function Menu() {
         <button
           type="button"
           onClick={() => openContact()}
-          className="label group flex h-8 items-center gap-6 bg-white px-3 text-char ring-1 md:gap-10 ring-char/10 transition-colors hover:bg-rb hover:text-white"
+          className="label group flex h-8 items-center gap-3 bg-white px-3 text-char ring-1 ring-char/10 sm:gap-6 md:gap-10 transition-colors hover:bg-rb hover:text-white"
         >
           Contact
           <Arrow className="h-3 w-3 transition-transform group-hover:translate-x-1" />

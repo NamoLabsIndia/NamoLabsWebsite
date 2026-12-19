@@ -80,14 +80,14 @@ export default function Hero() {
           </div>
         </motion.div>
 
-        {/* Logo mark */}
+        {/* Name */}
         <motion.div
           className="absolute left-8 top-8 text-rb"
           initial={{ opacity: 0, x: -30 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 1, ease: EASE, delay: 0.8 }}
         >
-          <span className="logo-mark w-[clamp(120px,11vw,190px)]" role="img" aria-label="Rebellion" />
+          <span className="logo-name w-[clamp(170px,16vw,300px)]" role="img" aria-label="Rebellion" />
         </motion.div>
 
         {/* Headline */}
@@ -120,7 +120,7 @@ export default function Hero() {
           <motion.div className="absolute inset-0" initial={{ scale: 1.15 }} animate={{ scale: 1 }} transition={{ duration: 2, ease: EASE }}>
             <Plate kind="monolith" seed={11} w={1100} h={900} className="grain h-full w-full" alt="Concrete monoliths against an overcast sky" />
           </motion.div>
-          <span className="logo-mark absolute left-5 top-6 w-[110px] text-rb" role="img" aria-label="Rebellion" />
+          <span className="logo-name absolute left-4 top-[25px] w-[104px] text-rb sm:left-5 sm:w-[140px]" role="img" aria-label="Rebellion" />
           <div className="label absolute bottom-0 right-0 flex w-[64%] justify-between bg-rb px-5 py-4 text-char [clip-path:polygon(28px_0,100%_0,100%_100%,0_100%,0_28px)]">
             <span>{LOCATION}</span>
             <span>Est.{FOUNDED}</span>
